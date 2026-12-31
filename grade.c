@@ -5,8 +5,14 @@
 			int score;
 			char grade;
 			
-			printf("請輸入分數: ");	
-			scanf("%d", &score);
+			do{
+				printf("請輸入分數: ");	
+				scanf("%d", &score);
+				if(score < 0 || score > 100){
+					printf("分數必須介於 0 到 100，");
+				} 
+			} while(score < 0 || score > 100);
+			
 			printf("你輸入的分數是 %d\n", score);
 			
 			if(score >= 90 && score <= 100){
